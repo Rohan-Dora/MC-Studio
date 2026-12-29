@@ -1,0 +1,25 @@
+/*
+id: default
+name: Default (Dark)
+author: Default
+*/
+body {
+	--color-ui: #121217;
+	--color-back: #0f0f13;
+	--color-dark: #0a0a0d;
+	--color-border: #23232d;
+	--color-selected: #34202a;
+	--color-elevated: #1a1a21;
+	--color-button: #25252f;
+	--color-bright_ui: #f4f4f7;
+	--color-accent: #ff2541;
+	--color-frame: #0a0a0d;
+	--color-text: #d0d0da;
+	--color-light: #f7f6fa;
+	--color-accent_text: #ffffff;
+	--color-bright_ui_text: #0a0a0d;
+	--color-subtle_text: #8d8d9c;
+	--color-grid: #2c2c37;
+	--color-wireframe: #6d6477;
+	--color-checkerboard: #121217;
+}

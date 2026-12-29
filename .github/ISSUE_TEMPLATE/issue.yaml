@@ -1,0 +1,22 @@
+name: Bug / Issue
+description: Report a bug or problem in MC Studio
+title: "Issue: "
+body:
+- type: textarea
+  id: description
+  attributes:
+    label: What happened?
+    description: What you did, what you expected, and what happened instead.
+  validations:
+    required: true
+- type: input
+  id: env
+  attributes:
+    label: Device & Browser
+    description: e.g. Android Chrome, Desktop Firefox, Electron
+  validations:
+    required: true
+- type: textarea
+  id: log
+  attributes:
+    label: Error message / console log (optional)
